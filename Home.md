@@ -11,7 +11,7 @@ A containerized web application that allows users to securely upload WAD files a
 - [x] HTTPS/SSL implementation
 - [x] Basic authentication for WAD uploads
 - [ ] Session-based authentication for all API endpoints
-- [ ] Rate limiting (partially implemented in nginx)
+- [x] Rate limiting on API
 - [ ] Input validation and sanitization
 - [ ] Secure file upload validation
 
@@ -19,7 +19,7 @@ A containerized web application that allows users to securely upload WAD files a
 - [x] WAD file upload system
 - [x] Separation of commercial/freeware IWADs
 - [x] PWAD storage and management
-- [ ] File type validation
+- [x] File type validation
 - [ ] Duplicate file detection
 - [ ] Basic file metadata tracking
 
