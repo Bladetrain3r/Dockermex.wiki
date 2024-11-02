@@ -93,6 +93,7 @@ A containerized web application that allows users to securely upload WAD files a
    - Configure system parameters
 
 ## Out of Scope for 1.0
+- Master server to synchronise across hosts
 - User registration system
 - Advanced server customization
 - Player statistics
