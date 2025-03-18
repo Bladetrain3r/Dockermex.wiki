@@ -10,10 +10,10 @@ A containerized web application that allows users to securely upload WAD files a
 ### 1. Security Layer
 - [x] HTTPS/SSL implementation
 - [x] Basic authentication for WAD uploads
-- [ ] Session-based authentication for all API endpoints
+- [x] Session-based authentication for all API endpoints
 - [x] Rate limiting on API
 - [ ] Input validation and sanitization
-- [ ] Secure file upload validation
+- [x] Secure file upload validation
 
 ### 2. File Management
 - [x] WAD file upload system
