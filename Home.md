@@ -12,7 +12,8 @@ A containerized web application that allows users to securely upload WAD files a
 - [x] Basic authentication for WAD uploads
 - [x] Session-based authentication for all API endpoints
 - [x] Rate limiting on API
-- [ ] Input validation and sanitization
+- [?] Input validation and sanitization
+- [x] Role based access control
 - [x] Secure file upload validation
 
 ### 2. File Management
